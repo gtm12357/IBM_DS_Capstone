@@ -1,9 +1,9 @@
-Current Jupyter Notebook link and filtered data sets (if github link int working please use nbviewer)
-	a)	https://github.com/gtm1235/IBM_DS_Capstone/blob/master/moving_challenge.ipynb
+Notebook and filtered data sets (if the GitHub viewer does not render the notebook, use nbviewer)
+	a)	https://github.com/gtm12357/IBM_DS_Capstone/blob/master/notebooks/neighborhood_relocation_recommendation.ipynb
 		or
-		https://nbviewer.jupyter.org/github/gtm1235/IBM_DS_Capstone/blob/master/moving_challenge.ipynb
-	b)	https://github.com/gtm1235/IBM_DS_Capstone/blob/master/austin_filtered.csv
-	c)	https://github.com/gtm1235/IBM_DS_Capstone/blob/master/chicago_filtered.csv
+		https://nbviewer.org/github/gtm12357/IBM_DS_Capstone/blob/master/notebooks/neighborhood_relocation_recommendation.ipynb
+	b)	https://github.com/gtm12357/IBM_DS_Capstone/blob/master/data/processed/austin_filtered.csv
+	c)	https://github.com/gtm12357/IBM_DS_Capstone/blob/master/data/processed/chicago_filtered.csv
 
 
 In order to solve the problem we must acquire a variety of data sets:
@@ -19,12 +19,12 @@ In order to solve the problem we must acquire a variety of data sets:
 2) 	I was able to find 4 of the 5 cities on Wikipedia, however, I had to search additional sources for data on Jacksonville,FL neighborhoods. 
 	We will use a variety of webscraping tools 	to extract the table data. These include:
 	a)	Pd.read_html – table extraction tool for html based data
-	b)	BeautifulSoup4 – an htm parsing tool
+	b)	BeautifulSoup4 – an HTML parsing tool
 	c)	Requests – http request module
 	d)	Numpy – matrix manipulation tool
 	e)	Pandas – series and dataframe manipulation tool
 
-3)	Latitude, Longitude and zip code geolocation data: this data will be obtained from gooles geolocation API using the requests module. 
+3)	Latitude, Longitude and zip code geolocation data: this data will be obtained from Google's geolocation API using the requests module. 
 	Python example:
 
 		url=’https://maps.googleapis.com/maps/api/geocode/json?latlng={},
