@@ -118,3 +118,8 @@ toronto_website_cluster_geocode.ipynb
 ~$ta Discussion.txt
 moving_challenge - Copy.ipynb
 Final Report 2.docx
+
+# Portfolio cleanup (2026)
+.DS_Store
+outputs/
+!.env.example
