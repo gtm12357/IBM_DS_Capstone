@@ -94,7 +94,6 @@ notebooks/
   neighborhood_relocation_recommendation.ipynb   main analysis (2019 outputs kept)
   archive/moving_challenge.ipynb                 earlier draft, kept to show the iteration
 data/
-  raw/          zip_code_database.csv, us_census_average_commute_times.csv (not used by the notebook)
   processed/    <city>_filtered.csv, venues_concat.csv, venues_merged.csv, ideal_venues_grouped.csv
 reports/        Data_Analysis_Relocation_Project.pdf
 figures/        screenshots and plots used in the report
@@ -138,9 +137,7 @@ To rerun the original data collection, copy `.env.example` to `.env`, add Foursq
 - **Venues:** [Foursquare](https://foursquare.com/) Places data, collected through the v2 API in August and September 2019.
 - **Demographics:** ZipWho.com. The `data/processed/*_filtered.csv` files hold the ZIP-level fields as scraped in 2019.
 - **Map tiles in the screenshots:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, rendered with Leaflet via Folium.
-- **`data/raw/`** holds two files from the 2019 exploration that the final notebook does not use:
-  - `zip_code_database.csv`: its columns match the free ZIP code database from unitedstateszipcodes.org.
-  - `us_census_average_commute_times.csv`: ZCTA-level mean commute times derived from U.S. Census American Community Survey data. The exact source table is not recorded.
+- **Not included:** two exploration files the final notebook never used, a ZIP code database (unitedstateszipcodes.org) and ZIP-level average commute times (derived from U.S. Census ACS data). They are in the git history before this cleanup.
 
 Third-party data stays under its providers' terms; the MIT license covers the code only.
 
